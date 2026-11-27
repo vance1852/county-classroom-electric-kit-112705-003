@@ -29,4 +29,4 @@ class TestBench(unittest.TestCase):
 
     def test_evidence_relationship(self):
         rows = read_rows()
-        self.assertTrue(rows[13]['id'] != rows[15]['id'] and rows[12]['limit_mA'] < rows[7]['limit_mA'])
+        self.assertTrue(rows[13]['id'] != rows[15]['id'] and rows[12]['limit_mA'] < rows[7]['limit_mA'] and rows[19]['shared_mV'][1] - rows[19]['shared_mV'][0] > rows[21]['shared_mV'][1] - rows[21]['shared_mV'][0])

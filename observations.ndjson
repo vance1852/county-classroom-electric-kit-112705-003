@@ -15,3 +15,11 @@
 {"seq": 15, "at": 20, "device": "meter", "kind": "series", "id": "A1", "from": 14, "until": 20, "values": [3, 4, 5, 6, 5, 4]}
 {"seq": 16, "at": 22, "device": "meter", "kind": "series", "id": "B2", "from": 16, "until": 22, "values": [2, 2, 3, 3, 4, 5]}
 {"seq": 17, "at": 23, "device": "teacher", "kind": "plan", "round": "e2", "targets": ["single", "pair"]}
+{"seq": 18, "at": 24, "device": "kit", "kind": "applied", "id": "C1", "range": "low", "reference": "r3"}
+{"seq": 19, "at": 25, "device": "kit", "kind": "applied", "id": "B2", "range": "low", "reference": "r2"}
+{"seq": 20, "at": 26, "device": "kit", "kind": "reference_check", "group": "main", "wire": ["A1", "B2"], "references": ["r1", "r2"], "shared_mV": [100, 112], "zero_error_mV": [0, 8]}
+{"seq": 21, "at": 28, "device": "kit", "kind": "rail", "limit_mA": 1000}
+{"seq": 22, "at": 29, "device": "kit", "kind": "reference_check", "group": "main", "wire": ["A1", "B2"], "references": ["r1", "r2"], "shared_mV": [100, 102], "zero_error_mV": [1, 2]}
+{"seq": 23, "at": 37, "device": "meter", "kind": "series", "id": "A1", "from": 29, "until": 37, "values": [3, 4, 5, 6, 7, 5, 4, 3]}
+{"seq": 24, "at": 37, "device": "meter", "kind": "series", "id": "B2", "from": 29, "until": 37, "values": [3, 3, 5, 5, 6, 5, 5, 4]}
+{"seq": 25, "at": 38, "device": "meter", "kind": "series", "id": "C1", "from": 32, "until": 38, "values": [1, 2, 3, 3, 2, 1]}

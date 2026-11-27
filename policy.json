@@ -50,5 +50,18 @@
       ],
       "duration_s": 5
     }
+  },
+  "reference_check": {
+    "max_zero_error_mV": 3,
+    "max_delta_mV": 5,
+    "groups": {
+      "main": [
+        "A",
+        "B"
+      ],
+      "isolated": [
+        "C"
+      ]
+    }
   }
 }
