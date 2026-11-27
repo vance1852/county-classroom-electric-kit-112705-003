@@ -1,0 +1,54 @@
+{
+  "devices": {
+    "kit": {
+      "rail_mA": 900,
+      "ports": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "meter": {
+      "channels": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  "adaptors": {
+    "p1": {
+      "range": "low",
+      "draw_mA": 350
+    },
+    "p2": {
+      "range": "high",
+      "draw_mA": 480
+    },
+    "p3": {
+      "range": "low",
+      "draw_mA": 270
+    }
+  },
+  "observations": {
+    "single": {
+      "ports": [
+        "A"
+      ],
+      "duration_s": 6
+    },
+    "pair": {
+      "ports": [
+        "A",
+        "B"
+      ],
+      "duration_s": 8
+    },
+    "extra": {
+      "ports": [
+        "C"
+      ],
+      "duration_s": 5
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{"seq": 1, "at": 0, "device": "teacher", "kind": "plan", "round": "e1", "targets": ["single", "pair", "extra"]}
+{"seq": 2, "at": 1, "device": "kit", "kind": "wire", "port": "A", "id": "A1", "adaptor": "p1"}
+{"seq": 3, "at": 1, "device": "kit", "kind": "wire", "port": "B", "id": "B1", "adaptor": "p2"}
+{"seq": 4, "at": 1, "device": "kit", "kind": "wire", "port": "C", "id": "C1", "adaptor": "p3"}
+{"seq": 5, "at": 2, "device": "kit", "kind": "applied", "id": "A1", "range": "low", "reference": "r1"}
+{"seq": 6, "at": 2, "device": "kit", "kind": "applied", "id": "B1", "range": "high", "reference": "r1"}
+{"seq": 7, "at": 2, "device": "kit", "kind": "received", "id": "C1", "range": "low", "reference": "r1"}
+{"seq": 8, "at": 3, "device": "kit", "kind": "rail", "limit_mA": 900}
+{"seq": 9, "at": 11, "device": "meter", "kind": "series", "id": "A1", "from": 3, "until": 11, "values": [3, 4, 5, 6, 5, 4, 3, 3]}
+{"seq": 10, "at": 11, "device": "meter", "kind": "series", "id": "B1", "from": 3, "until": 11, "values": [4, 4, 4, 4, 4, 5, 4, 3]}
+{"seq": 11, "at": 12, "device": "teacher", "kind": "handout", "round": "e1", "target": "pair", "refs": [9, 10]}
+{"seq": 12, "at": 13, "device": "kit", "kind": "wire", "port": "B", "id": "B2", "adaptor": "p3"}
+{"seq": 13, "at": 14, "device": "kit", "kind": "rail", "limit_mA": 550}
+{"seq": 14, "at": 16, "device": "kit", "kind": "received", "id": "B1", "range": "high", "arrival": 16}
+{"seq": 15, "at": 20, "device": "meter", "kind": "series", "id": "A1", "from": 14, "until": 20, "values": [3, 4, 5, 6, 5, 4]}
+{"seq": 16, "at": 22, "device": "meter", "kind": "series", "id": "B2", "from": 16, "until": 22, "values": [2, 2, 3, 3, 4, 5]}
+{"seq": 17, "at": 23, "device": "teacher", "kind": "plan", "round": "e2", "targets": ["single", "pair"]}
